@@ -11,11 +11,11 @@ Go to the launchpad designer and create a new catalog, in there create a tile. T
 ![](http://screencast.com/t/693K2PPu)
 
 Next create the target mapping:
-http://screencast.com/t/1b45tEHW
+![](http://screencast.com/t/1b45tEHW)
 
 Don't beat me up because i used LPD_CUST. It's been a while since i created this application.
 
 Here is the config for the launchpad in LPD_CUST
-http://screencast.com/t/byOIcWif
+![](http://screencast.com/t/byOIcWif)
 
 Now create a group and add your new tile to it. That should be it.
