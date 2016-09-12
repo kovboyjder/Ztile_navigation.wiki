@@ -11,11 +11,11 @@ Go to the launchpad designer and create a new catalog, in there create a tile. T
 ![](https://github.com/kovboyjder/Ztile_navigation/blob/master/Img/2016-09-12_1001.png)
 
 Next create the target mapping:
-https://github.com/kovboyjder/Ztile_navigation/blob/master/Img/2016-09-12_1002.png
+![](https://github.com/kovboyjder/Ztile_navigation/blob/master/Img/2016-09-12_1002.png)
 
 Don't beat me up because i used LPD_CUST. It's been a while since i created this application.
 
 Here is the config for the launchpad in LPD_CUST
-https://github.com/kovboyjder/Ztile_navigation/blob/master/Img/2016-09-12_1002_001.png
+![](https://github.com/kovboyjder/Ztile_navigation/blob/master/Img/2016-09-12_1002_001.png)
 
 Now create a group and add your new tile to it. That should be it.
